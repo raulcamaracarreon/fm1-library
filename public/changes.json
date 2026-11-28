@@ -1,45 +1,30 @@
 {
-  "sourceUpdated": "2026-11-27 21:02 UTC",
+  "sourceUpdated": "2026-11-28 21:02 UTC",
   "new": [
-    "cozyfm1games",
-    "fm1gta",
-    "gargoyle",
-    "openvalive"
+    "bbljambox",
+    "fm1gtamultiplayer",
+    "mworm",
+    "noeulim",
+    "nyma"
   ],
   "updated": [
-    "a22",
     "afterimages",
-    "arctic",
-    "argo",
-    "aurora",
     "b3organ",
-    "bluesbox",
-    "bourdon",
-    "felucca",
-    "felucca8",
-    "fikhs",
-    "fm1again",
-    "guru600",
-    "h1",
+    "caravel",
+    "fm1zx",
+    "fm1tonic",
+    "fm1dock",
+    "frodhes",
     "jiant",
+    "kwasub",
     "loafbreaker",
     "loom",
     "matryoshka",
-    "obervave",
-    "pingos1",
-    "piterfly",
-    "prophet67",
+    "pvox",
     "quantumgammawave",
-    "quartet",
     "ravel",
-    "shineon",
-    "sillage",
-    "sloopdx",
-    "stack",
-    "zp12"
+    "sidou",
+    "stack"
   ],
-  "removed": [
-    "aetherfm1",
-    "mycelium"
-  ]
+  "removed": []
 }
