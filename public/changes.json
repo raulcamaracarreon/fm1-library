@@ -1,30 +1,32 @@
 {
-  "sourceUpdated": "2026-11-28 21:02 UTC",
+  "sourceUpdated": "2026-11-29 21:02 UTC",
   "new": [
-    "bbljambox",
-    "fm1gtamultiplayer",
-    "mworm",
-    "noeulim",
-    "nyma"
+    "coastline",
+    "reel1",
+    "sm87",
+    "vizardfm"
   ],
   "updated": [
-    "afterimages",
-    "b3organ",
-    "caravel",
-    "fm1zx",
+    "amb",
+    "arpwav09",
+    "artihive",
+    "ctl",
+    "drumtonic",
+    "duell",
+    "fikhs",
     "fm1tonic",
-    "fm1dock",
+    "fomni",
     "frodhes",
     "jiant",
-    "kwasub",
+    "lrry",
     "loafbreaker",
     "loom",
     "matryoshka",
-    "pvox",
+    "nyma",
+    "polly",
     "quantumgammawave",
-    "ravel",
-    "sidou",
-    "stack"
+    "stack",
+    "x0x"
   ],
   "removed": []
 }
