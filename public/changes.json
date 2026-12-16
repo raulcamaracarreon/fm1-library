@@ -1,37 +1,27 @@
 {
-  "sourceUpdated": "2026-12-16 07:19 UTC",
+  "sourceUpdated": "2026-12-16 22:01 UTC",
   "new": [
-    "alemajer33",
-    "clmnt",
-    "coracle",
-    "fmini1pro",
-    "lucidtape",
-    "muckefm",
-    "nd07monolith",
-    "tessera-midi",
-    "toddlerjams",
-    "warehouseplanet",
-    "sizhu"
+    "memcard",
+    "phreak"
   ],
   "updated": [
-    "abyss",
-    "bigorna",
-    "choralroot",
+    "alemajer33",
+    "boaro",
     "crescent",
-    "dwgs8000",
-    "guru600",
-    "jiant",
-    "kwasub",
+    "doublerainbow",
+    "fm2000",
+    "frodhes",
     "loafbreaker",
-    "loom",
-    "matryoshka",
+    "manifold",
+    "muckefm",
+    "optimist",
+    "petal",
     "quantumgammawave",
+    "radiotodrone",
     "rainbow",
-    "soundplant",
-    "sum1",
-    "tessera",
-    "tonitor",
-    "vcsfm1"
+    "ruido",
+    "schmasound1",
+    "warehouseplanet"
   ],
   "removed": []
 }
