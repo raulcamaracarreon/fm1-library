@@ -1,27 +1,36 @@
 {
-  "sourceUpdated": "2026-12-16 22:01 UTC",
+  "sourceUpdated": "2026-12-17 18:50 UTC",
   "new": [
-    "memcard",
-    "phreak"
+    "electrosix",
+    "fmarcave",
+    "hakke",
+    "kiframe",
+    "xorbit"
   ],
   "updated": [
-    "alemajer33",
-    "boaro",
-    "crescent",
+    "bonbloop",
+    "bourdon",
     "doublerainbow",
-    "fm2000",
-    "frodhes",
-    "loafbreaker",
+    "grainpiano",
+    "jiant",
+    "loomfm1",
+    "loom",
     "manifold",
+    "mdma",
+    "memcard",
     "muckefm",
+    "offworld",
+    "ogsynth",
     "optimist",
-    "petal",
+    "orrery",
+    "playloopfm",
     "quantumgammawave",
-    "radiotodrone",
     "rainbow",
+    "rand",
     "ruido",
-    "schmasound1",
-    "warehouseplanet"
+    "seq1"
   ],
-  "removed": []
+  "removed": [
+    "soundplant"
+  ]
 }
