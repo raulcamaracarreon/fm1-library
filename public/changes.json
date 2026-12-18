@@ -1,36 +1,38 @@
 {
-  "sourceUpdated": "2026-12-17 18:50 UTC",
+  "sourceUpdated": "2026-12-18 18:03 UTC",
   "new": [
-    "electrosix",
-    "fmarcave",
-    "hakke",
-    "kiframe",
-    "xorbit"
+    "aether",
+    "batuquebr",
+    "camelgroove",
+    "dubstation",
+    "ether",
+    "fmtron",
+    "nrdlr",
+    "rave93",
+    "wave"
   ],
   "updated": [
-    "bonbloop",
-    "bourdon",
-    "doublerainbow",
-    "grainpiano",
+    "aspenbreeze",
+    "bigorna",
+    "dwgs8000",
+    "fiendbox",
+    "fmarcave",
+    "audiorouter",
     "jiant",
-    "loomfm1",
+    "mvance",
+    "kittenrack",
     "loom",
-    "manifold",
-    "mdma",
-    "memcard",
     "muckefm",
-    "offworld",
-    "ogsynth",
-    "optimist",
     "orrery",
+    "phreak",
     "playloopfm",
     "quantumgammawave",
     "rainbow",
-    "rand",
-    "ruido",
-    "seq1"
+    "seq1",
+    "sidj",
+    "stardistroyer",
+    "tonitor",
+    "sizhu"
   ],
-  "removed": [
-    "soundplant"
-  ]
+  "removed": []
 }
